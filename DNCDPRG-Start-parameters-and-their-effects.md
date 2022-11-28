@@ -10,10 +10,10 @@ Original Adlib or SoundBlaster compatible music and SoundBlaster sound effects:
 
 "ADL220 SBP2227"
 
-MT-32 Music mode:
+MT-32/LAPC-I Music mode:
 
 "MID330"
 
-MT-32 Music mode with SoundBlaster sound effects:
+MT-32/LAPC-I Music mode with SoundBlaster sound effects:
 
 "MID330 SBP2227"
