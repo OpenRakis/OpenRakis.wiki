@@ -1,6 +1,6 @@
 Adlib Gold music mode:
 
-"DNCDPRG ADG330"
+"ADG330"
 
 Adlib Gold mode together with Sound Blaster sound effects:
 
