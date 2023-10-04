@@ -8,7 +8,7 @@ Adlib Gold mode together with Sound Blaster sound effects:
 
 Original Adlib or compatible SoundBlaster music:
 
-"ADP220"
+"ADL220"
 
 Original Adlib or SoundBlaster compatible music and SoundBlaster sound effects:
 
