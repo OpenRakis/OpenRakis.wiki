@@ -10,7 +10,7 @@ Original Adlib or compatible SoundBlaster music:
 
 "ADL220"
 
-Original Adlib or SoundBlaster compatible music and SoundBlaster sound effects:
+SoundBlaster compatible music and SoundBlaster sound effects:
 
 "ADP220 SBP2227"
 
