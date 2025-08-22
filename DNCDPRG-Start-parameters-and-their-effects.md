@@ -33,3 +33,11 @@ Joystick support (gameport controller):
 Tell it to write saves in C:\DUNECD:
 
 "WRIC:\"
+
+Use XMS (BIOS function):
+
+"XMS"
+
+Use EMS driver:
+
+"EMS386"
