@@ -21,3 +21,15 @@ MT-32/LAPC-I Music mode:
 MT-32/LAPC-I Music mode with SoundBlaster sound effects:
 
 "MID330 SBP2227"
+
+Super smooth animations:
+
+"SAF"
+
+Joystick support (gameport controller):
+
+"JOY"
+
+Tell it to write saves in C:\DUNECD:
+
+"WRIC:\"
